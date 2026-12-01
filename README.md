@@ -1,49 +1,68 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0e11,100:1a1d26&height=150&section=header&text=Oathan%20Rex&fontSize=40&fontColor=f2f3f5&fontAlignY=44&desc=Full-Stack%20Developer%20%7C%20Client-Side%20Systems%20%26%20AI%20Tooling&descAlignY=68&descSize=16"/>
+<!-- Header Banner: Waving Gradient with Twinkling Animation -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=OathanRex&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20Creative%20Technologist&descAlignY=54&descSize=18"/>
 
-<br/>
-
-<!-- Dynamic Typing Summary -->
+<!-- Dynamic Typing SVG -->
 <a href="https://oathanrex.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=60A5FA&center=true&vCenter=true&multiline=false&repeat=true&random=false&width=680&height=42&lines=Creator+of+PerspectiveFix+%C2%B7+Chromatic+Lab+%C2%B7+AdSenseReady+AI;100%25+Client-Side+Web+Workstations+%26+Python+MCP+Pipelines;Perceptual+OKLCH+Color+Science+%C2%B7+AST+Tooling+%C2%B7+Computer+Vision" alt="Oathan Rex Focus"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%26+Creative+Technologist;Creator+of+PerspectiveFix+%26+JSUnpacker+Studio;Building+the+future%2C+one+commit+at+a+time" alt="Typing SVG" />
 </a>
 
-<!-- Profile Metrics & Quick Actions -->
+<!-- Profile Views, Followers & Star Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oathanrex&label=Views&color=1f2937&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=oathanrex&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
   <a href="https://github.com/oathanrex?tab=followers">
-    <img src="https://img.shields.io/github/followers/oathanrex?label=Followers&style=flat-square&color=2563eb" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/oathanrex?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
   </a>
   <a href="https://github.com/oathanrex?tab=repositories&sort=stargazers">
-    <img alt="Total Stars" src="https://custom-icon-badges.demolab.com/github/stars/oathanrex?color=0f766e&style=flat-square&labelColor=115e59&logo=star"/>
+    <img alt="Total Stars" title="Total Stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/oathanrex?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/>
   </a>
-  <a href="https://oathanrex.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-oathanrex.github.io-141518?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://buymeacoffee.com/oathanrex">
-    <img src="https://img.shields.io/badge/Sponsor-Buy_Me_a_Coffee-d97706?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Buy Me A Coffee"/>
+  <a href="https://github.com/oathanrex?tab=followers">
+    <img alt="Follow on GitHub" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/oathanrex?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
   </a>
 </p>
 
-<!-- Links -->
+<!-- Social Icons Section -->
 <p align="center">
-  <a href="https://oathanrex.github.io">Portfolio</a> &middot;
-  <a href="https://codepen.io/OathanRex">CodePen</a> &middot;
-  <a href="https://www.youtube.com/@oathanrex">YouTube</a> &middot;
-  <a href="https://dev.to/oathanrex">Dev.to</a> &middot;
-  <a href="https://discord.gg/VJjSnHQv">Discord</a> &middot;
-  <a href="mailto:oathanrex@gmail.com">Email</a>
+  <a href="https://oathanrex.github.io" title="Official Portfolio"><img width="34px" alt="Portfolio" src="https://img.icons8.com/fluency/48/domain.png"/></a>
+  &#8287;&#8287;&#8287;&#8287;&#8287;
+  <a href="https://www.youtube.com/@oathanrex" title="YouTube"><img width="34px" alt="YouTube" src="https://i.imgur.com/qiXu7b2.png"/></a>
+  &#8287;&#8287;&#8287;&#8287;&#8287;
+  <a href="https://discord.gg/VJjSnHQv" title="Discord Community"><img width="34px" alt="Discord" src="https://i.imgur.com/OViZO8J.png"/></a>
+  &#8287;&#8287;&#8287;&#8287;&#8287;
+  <a href="https://dev.to/oathanrex" title="Dev.to"><img width="34px" alt="Dev.to" src="https://i.imgur.com/mVm29vK.png"/></a>
+  &#8287;&#8287;&#8287;&#8287;&#8287;
+  <a href="https://codepen.io/OathanRex" title="CodePen"><img width="34px" alt="CodePen" src="https://img.icons8.com/fluency/48/codepen.png"/></a>
 </p>
+
+<!-- Social & Verification Badges -->
+<p align="center">
+  <a href="https://oathanrex.github.io">
+    <img src="https://img.shields.io/badge/Official%20Website-oathanrex.github.io-00DC82?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Official Website"/>
+  </a>
+  <a href="https://codepen.io/OathanRex">
+    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/>
+  </a>
+  <a href="mailto:oathanrex@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://buymeacoffee.com/oathanrex">
+    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee"/>
+  </a>
+</p>
+
+<!-- Animated Developer Illustration -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="680" alt="Coding Animation"/>
 
 </div>
 
----
+<br/>
 
-### Engineering Focus
+### About Me
 
-I build **zero-telemetry browser workstations** and **developer/AI automation tooling** — combining perceptually uniform OKLCH/Display-P3 color math, HTML5 Canvas computer vision, AST JavaScript deobfuscation, and Python MCP/CLI audit engines.
+I am a Full-Stack Developer and Systems/Tooling Engineer designing privacy-first browser architectures, AST deobfuscators, and high-performance Web utilities. My engineering work is grounded in **100% client-side computation**, perceptually uniform color science (OKLCH), zero-layout-shift interfaces, and sub-millisecond execution.
+
+Official developer portfolio and interactive project hub: **[oathanrex.github.io](https://oathanrex.github.io)**
 
 ---
 
@@ -89,7 +108,8 @@ I build **zero-telemetry browser workstations** and **developer/AI automation to
 | **[Image Merger Pro](https://github.com/oathanrex/image-merger-pro)** | [oathanrex.github.io/image-merger-pro](https://oathanrex.github.io/image-merger-pro/) | TypeScript photo combiner, stitcher & grid collage builder running 100% locally in browser memory. |
 | **[Image Converter Pro](https://github.com/oathanrex/image-converter-pro)** | [oathanrex.github.io/image-converter-pro](https://oathanrex.github.io/image-converter-pro/) | Client-side multi-format raster image converter (JPG, PNG, WEBP, GIF, BMP) with zero server round-trips. |
 | **[Base64 Tools Hub](https://github.com/oathanrex/base64-tools)** | [oathanrex.github.io/base64-tools](https://oathanrex.github.io/base64-tools/) | 35+ encoder/decoder utilities for text, batch images, PDF, audio, video, CSS Data URIs, and JWT/Basic-Auth inspection. |
-| **[MarkdownStudio](https://github.com/oathanrex/MarkdownStudio)** | [oathanrex.github.io/MarkdownStudio](https://oathanrex.github.io/MarkdownStudio/) | Feature-rich Markdown workspace with live split preview, KaTeX math equations, Mermaid diagrams, and version history. |
+| **[Markdown Editor](https://github.com/oathanrex/markdown-editor)** | [oathanrex.github.io/markdown-editor](https://oathanrex.github.io/markdown-editor/) | Desktop-grade offline PWA Markdown editor featuring synchronized split preview, GitHub Flavored Markdown, KaTeX LaTeX math equations, and Mermaid diagrams. |
+| **[MarkdownStudio](https://github.com/oathanrex/MarkdownStudio)** | [oathanrex.github.io/MarkdownStudio](https://oathanrex.github.io/MarkdownStudio/) | Feature-rich Markdown workspace with live split preview, syntax highlighting, math equations, Mermaid diagrams, and version history. |
 | **[VoiceScribe](https://github.com/oathanrex/VoiceScribe)** | [oathanrex.github.io/VoiceScribe](https://oathanrex.github.io/VoiceScribe/) | On-device speech-to-text studio supporting 100+ languages and multilingual voice commands. |
 | **[KeySearchPro](https://github.com/oathanrex/keysearchpro)** | [oathanrex.github.io/keysearchpro](https://oathanrex.github.io/keysearchpro/) | Client-side keyword research utility with unlimited queries and CSV export. |
 
@@ -141,10 +161,16 @@ I build **zero-telemetry browser workstations** and **developer/AI automation to
 
 ---
 
+## Support & Connect
+
 <div align="center">
-  <strong>Oathan Rex</strong> &middot;
-  <a href="https://oathanrex.github.io">Portfolio</a> &middot;
-  <a href="https://perspectivefix.app">PerspectiveFix</a> &middot;
-  <a href="https://oathanrex.github.io/chromatic-laboratory/">Chromatic Lab</a> &middot;
-  <a href="mailto:oathanrex@gmail.com">oathanrex@gmail.com</a>
+
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/oathanrex)
+
+<br/>
+
+**Oathan Rex** · [Portfolio](https://oathanrex.github.io) · [PerspectiveFix](https://perspectivefix.app) · [Chromatic Lab](https://oathanrex.github.io/chromatic-laboratory/) · [GitHub](https://github.com/oathanrex) · [CodePen](https://codepen.io/OathanRex) · [Contact](mailto:oathanrex@gmail.com)
+
+<sub>100% In-Browser Privacy · Zero Server Telemetry</sub>
+
 </div>
