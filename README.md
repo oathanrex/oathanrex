@@ -145,9 +145,9 @@ Official developer portfolio and interactive project hub: **[oathanrex.github.io
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=oathanrex&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="OathanRex GitHub Stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=oathanrex&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="OathanRex GitHub Stats" />
 &nbsp;
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=oathanrex&theme=tokyonight&hide_border=false&layout=compact" alt="OathanRex Top Languages" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=oathanrex&theme=tokyonight&hide_border=false&layout=compact" alt="OathanRex Top Languages" />
 
 <br/><br/>
 
@@ -155,7 +155,7 @@ Official developer portfolio and interactive project hub: **[oathanrex.github.io
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=oathanrex&theme=tokyo-night&hide_border=false" alt="OathanRex Activity Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oathanrex&theme=tokyonight" alt="OathanRex Activity Graph" />
 
 </div>
 
