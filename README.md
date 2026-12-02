@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing SVG -->
 <a href="https://oathanrex.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%26+Creative+Technologist;Creator+of+PerspectiveFix+%26+JSUnpacker+Studio;Building+the+future%2C+one+commit+at+a+time" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=720&height=130&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer+%26+Creative+Technologist;Creator+of+PerspectiveFix+%26+JSUnpacker+Studio;Building+the+future%2C+one+commit+at+a+time" alt="Typing SVG" />
 </a>
 
 <!-- Profile Views, Followers & Star Badges -->
